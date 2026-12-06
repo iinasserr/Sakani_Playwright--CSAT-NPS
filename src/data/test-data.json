@@ -1,0 +1,368 @@
+{
+  "environments": {
+    "sapaPortalUrl": "https://pre-sakani-partners.housingapps.sa/auth",
+    "userPortalUrl": "https://pre-sakani.housingapps.sa",
+    "adminPortalUrl": "https://pre-sakani-admin.housingapps.sa/auth",
+    "sayalUrl": "https://test-sayal.housingapps.sa/auth/Login",
+    "cmsUrl": "https://pre-sakani-admin.housingapps.sa/cms_portal/sign_in"
+  },
+  "services": {
+    "offplan-booking": {
+      "projectName": "Automation Project Offplan 20261108022956",
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "sakaniUserId": "1300061022",
+      "bookedUnitCode": "01-01-0831-14-110"
+    },
+    "auction-journey": {
+      "projectName": "Automation Auction 20261107235845",
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "sakaniUserId": "1300061022",
+      "auctionStartDate": "08-11-2026",
+      "auctionEndDate": "08-11-2026",
+      "auctionStartTime": "04:58",
+      "auctionEndTime": "06:58"
+    },
+    "moh-land-booking-journey": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "sakaniUserIdMoh": "1119880072",
+      "projectName": "Automation Moh Land Project 20261108014824"
+    },
+    "mega-project": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "megaProjectName": "Mega Project 20261108014302",
+      "projectName": "Automation Project Offplan 20261108014148",
+      "sakaniUserId": ""
+    },
+    "loyalty-sharrai": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "sakaniUserId": "1019075926",
+      "companyName": "Automation Test Company 20261109120809",
+      "dealName": "Automation Test Deal 20261109120809"
+    },
+    "waiting-list": {
+      "developerUserId": "1023129537",
+      "projectName": "الهفوف - الفايزية - إسكان الجوهرة",
+      "sakaniUserId": "1040192153"
+    },
+    "discount-on-reserved-unit": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project Offplan 20261108005221",
+      "sakaniUserId": "1107270611",
+      "unitPriceBeforeDiscount": "100000",
+      "unitPriceAfterDiscount": "70000",
+      "bookedUnitCode": "01-01-0757-5-101"
+    },
+    "reissue-price-quotation": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project 20261108032936",
+      "sakaniUserId": "1119800005",
+      "bookedUnitCode": "01-01-0752-17-113"
+    },
+    "cash-payment": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project Offplan 20261108000431",
+      "sakaniUserId": "1441376098",
+      "bookedUnitCode": "01-01-0749-6-102"
+    },
+    "contract-status-inquiry": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project Offplan 20261108002105",
+      "sakaniUserId": "1441376098",
+      "bookedUnitCode": "01-01-0728-6-102"
+    },
+    "publish-unit": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "advertiserId": "1023129537",
+      "lastAdLicenseCounter": 8986749517,
+      "AdLicenseNumber": "20261108032308"
+    },
+    "offPlan-basket-multiple-booking": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project Offplan 20261108015323",
+      "sakaniUserId": "1300070834",
+      "unit1Code": "01-01-0753-6-102",
+      "unit2Code": "01-01-0753-5-101"
+    },
+    "selling-to-companies": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project 20261029102937",
+      "companyUser": "1001234342",
+      "companyCR": "7001234342",
+      "companyUnitCode": "01-01-0761-5-101"
+    },
+    "unit-delivery": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project 20261108024328",
+      "sakaniUserId": "1300070834",
+      "deliveryUnitCode": "01-01-0759-6-102"
+    },
+    "payments-and-transactions": {
+      "sakaniUserId": "1019075926"
+    },
+    "buy-design": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "projectName": "Automation Moh Land Project 20261107224753",
+      "designName": "TestCrew test",
+      "only-design": {
+        "userId": "1300065299"
+      },
+      "with-fitting": {
+        "userId": "1330042116"
+      },
+      "with-fitting-and-building-permit": {
+        "userId": "1300065433"
+      }
+    },
+    "resale-of-units": {
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project Offplan 20261107232440",
+      "sellerUserId": "1300061022",
+      "buyerUserId": "1300067088",
+      "buyerDOB": "16051428",
+      "requestNumber": "2026-11-07-0002",
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "bookedUnitCode": "01-01-0831-14-110"
+    },
+    "auction": {
+      "projectName": "Automation Auction 20261027132307",
+      "auctionStartDate": "28-10-2026",
+      "auctionEndDate": "28-10-2026",
+      "auctionStartTime": "16:28",
+      "auctionEndTime": "16:32"
+    },
+    "unit-comparison": {
+      "projectName": "Automation Project 20261004105043",
+      "sakaniUserId": "1607143630"
+    },
+    "report-the-unit": {
+      "sakaniUserId": "1441376098",
+      "deliveryUnitCode": "01-01-0720-5-101"
+    },
+    "stamp-management": {
+      "developerUserId": "1023129537"
+    },
+    "dashboard-view": {
+      "developerUserId": "1023129537"
+    },
+    "sales-channels-target-audience-unit-issuance": {
+      "developerUserId": "1023129537",
+      "unitWithoutSalesChannels": "02-01-0146-11-10003",
+      "userId": "1300070834",
+      "sakaniUserId": "1441376098"
+    },
+    "update-participated-bank": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "projectName": "Automation Project 20261007095117",
+      "sakaniUserId": "1300070834"
+    },
+    "completion-rate-management": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "projectName": "Automation Project 20261007095117",
+      "sakaniUserId": "1300070834"
+    },
+    "view-project-unit-readymade": {
+      "projectName": "readymade private land",
+      "sakaniUserId": "1441376098"
+    },
+    "update-unit": {
+      "projectName": "Automation Project P_003",
+      "projectCode": "02-01-0149",
+      "availableUnitCode": "02-01-0149-5-101",
+      "bookedUnitCode": "02-01-0149-6-102",
+      "developerUserId": "1023129537",
+      "sakaniUserId": "1300070834",
+      "newUnitCode": "02-01-0149-102-5555",
+      "unitCodeUpdatePrice": "02-01-0149-8-104",
+      "exsitingPrice": "28010",
+      "updatedPrice": 28012
+    },
+    "card-details": {
+      "projectName": "Automation Project P_003",
+      "realEstateDataProjectName": "الهفوف - الفايزية - إسكان الجوهرة TEST",
+      "sakaniUserId": "1441376098"
+    },
+    "list-of-real-estate-brokers-and-developers": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "projectName": "Automation Project 20261007095117",
+      "sakaniUserId": "1300070834",
+      "developerName": "شركة الضاحية المثالية للتطوير والاستثمار العقاري"
+    },
+    "secure-payment-schedules": {
+      "projectName": "Automation Project Offplan 20261006143505",
+      "sakaniUserId": "1441376098",
+      "deliveryUnitCode": "01-01-0720-5-101"
+    },
+    "readymade": {
+      "projectName": "Automation Project P_003",
+      "sakaniUserId": "1441376098",
+      "projectCode": "02-01-0149",
+      "availableUnitCode": "02-01-0149-5-101",
+      "bookedUnitCode": "02-01-0149-6-102",
+      "developerUserId": "1023129537",
+      "unitCodeUpdatePrice": "02-01-0149-8-104",
+      "exsitingPrice": "28008",
+      "updatedPrice": 28010
+    },
+    "flexible-payment-schedule": {
+      "projectName": "Automation Project P_003",
+      "developerUserId": "1023129537",
+      "scheduleTitleAr": "جدول دفع مرن لخدمات أتمتة الاختبارات 20261108013043",
+      "scheduleTitleEn": "Automation Flexible Payment Schedule 20261108013043"
+    },
+    "generate-reports": {
+      "projectName": "Automation Project P_003",
+      "developerUserId": "1023129537"
+    },
+    "registration": {
+      "newUserId": "1119888076"
+    },
+    "developer-unit-reservation": {
+      "sakaniUserIdEligible": "1330042042",
+      "sakaniUserIdNonEligible": "1300070834",
+      "unitCodeOffplanPrivate": "02-01-0213-11-107",
+      "unitCodeOffplanMoh": "01-01-0717-7-103",
+      "developerUserId": "1023129537",
+      "OffplanPrivateProject": "Automation Project Offplan 20261006142700",
+      "OffplanMohProject": "Automation Project Offplan 20261006132208"
+    },
+    "request-publish-project": {
+      "projectName": "Automation Developer Project Offplan 20261108034310",
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "sakaniUserId": "1300070834"
+    },
+    "verifying-eligibility-for-developmental-housing": {
+      "developerUserId": "1023129537",
+      "sakaniUserId": "1059998823"
+    },
+    "reservation-management-filters": {
+      "developerUserId": "1023129537"
+    },
+    "news-housing-products-support": {
+      "sakaniUserId": "1300070834"
+    },
+    "metaverse-management": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "sapaCompanyAdmin": "1023129537",
+      "sapaCompanyUser": "1023129538"
+    },
+    "search-engine": {
+      "sakaniUserId": "1300070834"
+    },
+    "recommendations": {
+      "sakaniUserId": "1300070834",
+      "offPlanProjectId": 2896
+    },
+    "update-financial-institute": {
+      "sakaniUserId": "1300070834",
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "bankName": "Test Automation Bank 20261108060720",
+      "projectName": "Automation Project Offplan 20261006132208"
+    },
+    "voucher-management": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "voucherName": "Test Automation Voucher 20261108062238"
+    },
+    "real-estate-tax-exemption": {
+      "sakaniUserId": "1119880074"
+    },
+    "loyalty-admin-deals": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "companyName": "Automation Test Company 20260928145234"
+    },
+    "user-management": {
+      "developerUserId": "1023129537",
+      "userId": "1028609657",
+      "crNumber": "1010486785",
+      "email": "testoneuser@test.com",
+      "phoneNumber": "509404040"
+    },
+    "creating-an-advertising-campaign": {
+      "developerUserId": "1023129537",
+      "requestNumber": "2610004",
+      "email": "Admin@sayal.sa",
+      "password": "Sayal@123",
+      "otp": "12345"
+    },
+    "engineering-offices": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "engineeringOfficeName": "Engineering Office Name 20261108012353",
+      "designerNameInputfield": "Designer Name 20261108012421"
+    },
+    "self-build-land-project-creation": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "projectName": "SelfConstruction Prject Name 20261108055157",
+      "servicesPackegesUrl": "https://pre-sakani-admin.housingapps.sa/nrep/service_packages/45?tab=2"
+    },
+    "payment-tracking": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537",
+      "projectName": "Automation Project Offplan 20261108030929",
+      "sakaniUserId": "1441376098",
+      "bookedUnitCode": "01-01-0751-11-107"
+    },
+    "events-tags": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "tagName": "Tag Name 20261109092051"
+    },
+    "show-real-estate-advisor": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "projectName": "Automation Project 20261103095019",
+      "developerUserId": "1023129537",
+      "bene": {
+        "userId": "1070001356"
+      },
+      "nonBene": {
+        "userId": "1070001739"
+      },
+      "beneWithCertificate": {
+        "userId": "1070001592"
+      }
+    },
+     "update-sakani-services-page": {
+      "adminEmailCms": "sakani.cms@oivan.com",
+      "adminPasswordCms": "1234Abcd"
+    },
+     "update-balady-plus-url": {
+      "projectName": "مشروع مساكن طيبة المدائن",
+      "megaProjectName": "ضاحية احسان"
+    }
+  }
+}
