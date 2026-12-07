@@ -10,5 +10,11 @@ export const UnitBookingObjects = {
   madaPaymentTitle: {
     title: "الدفع بواسطة مدى"
   },
+   otpCode: {
+    xpath: '//skn-otp-input-v6/descendant::input',
+  },
+  verifyButton: {
+    xpath: "//button[contains(text(), 'تحقق')]",
+  },
 } as const;
 

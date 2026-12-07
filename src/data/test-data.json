@@ -1,7 +1,7 @@
 {
   "environments": {
     "sapaPortalUrl": "https://pre-sakani-partners.housingapps.sa/auth",
-    "userPortalUrl": "https://pre-sakani.housingapps.sa",
+    "userPortalUrl": "https://stg-sakani.housingapps.sa/",
     "adminPortalUrl": "https://pre-sakani-admin.housingapps.sa/auth",
     "sayalUrl": "https://test-sayal.housingapps.sa/auth/Login",
     "cmsUrl": "https://pre-sakani-admin.housingapps.sa/cms_portal/sign_in"
@@ -240,8 +240,15 @@
       "projectName": "Automation Project P_003",
       "developerUserId": "1023129537"
     },
-    "registration": {
-      "newUserId": "1119888076"
+    "check-eligibility": {
+      "newUserId": "1800000111"
+    },
+    "appeal-request": {
+      "newUserId": "1800002231",
+      "comments": "test appeal request comment"
+    },
+    "eligibility-waiver": {
+      "sakaniUserId": "1077897947"
     },
     "developer-unit-reservation": {
       "sakaniUserIdEligible": "1330042042",

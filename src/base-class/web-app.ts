@@ -54,10 +54,12 @@ import { SelfConstructionPage } from '@pages/SelfConstructionPage';
 import { UserLoyaltyPage } from '@pages/UserLoyaltyPage';
 import { UpdateSakaniServicesPage } from '@pages/UpdateSakaniServicesPage';
 import { UpdateBaladyPlusUrlPage } from '@pages/UpdateBaladyPlusUrlPage';
+import { AppealRequestPage } from '@pages/AppealRequestPage';
+import { EligibilityWaiverPage } from '@pages/EligibilityWaiverPage';
 
 export class WebApp {
-  page: Page;
-  loginPage: InstanceType<typeof LoginPage>;
+    page: Page;
+    loginPage: InstanceType<typeof LoginPage>;
   marketplaceLandingPage: InstanceType<typeof MarketplaceLandingPage>;
   projectDetailsPage: InstanceType<typeof ProjectDetailsPage>;
   projectUnitsPage: InstanceType<typeof ProjectUnitsPage>;
@@ -112,7 +114,8 @@ export class WebApp {
   userLoyaltyPage: InstanceType<typeof UserLoyaltyPage>;
   updateSakaniServicesPage: InstanceType<typeof UpdateSakaniServicesPage>;
   updateBaladyPlusUrlPage: InstanceType<typeof UpdateBaladyPlusUrlPage>;
-
+  appealRequestPage: InstanceType<typeof AppealRequestPage>;
+  eligibilityWaiverPage: InstanceType<typeof EligibilityWaiverPage>;
   constructor(page: Page) {
     this.page = page;
     this.loginPage = new LoginPage(page);
@@ -220,6 +223,8 @@ export class WebApp {
     this.userLoyaltyPage = new UserLoyaltyPage(page);
     this.updateSakaniServicesPage = new UpdateSakaniServicesPage(page);
     this.updateBaladyPlusUrlPage = new UpdateBaladyPlusUrlPage(page);
+    this.appealRequestPage = new AppealRequestPage(page);
+    this.eligibilityWaiverPage = new EligibilityWaiverPage(page);
   }
 }
 

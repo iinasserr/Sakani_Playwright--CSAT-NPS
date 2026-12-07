@@ -64,4 +64,18 @@ export class UnitBookingPage {
   async expectSalesContractSuccess() {
     await expect(this.page.getByRole('heading', { name: 'تهانينا' })).toBeVisible();
   }
+   async enterOtp(otp = ['1', '2', '3', '4']) {
+    const otpCode = this.page.locator(UnitBookingObjects.otpCode.xpath);
+    await expect(otpCode.first()).toBeVisible({ timeout: 30000 });
+    for (let index = 0; index < otp.length; index++) {
+      await otpCode.nth(index).fill(otp[index]);
+    }
+  }
+
+  async clickOnVerifyButton() {
+    const verifyButton = this.page.locator(UnitBookingObjects.verifyButton.xpath);
+    await expect(verifyButton).toBeVisible({ timeout: 90000 });
+    await verifyButton.click();
+  }
+
 }

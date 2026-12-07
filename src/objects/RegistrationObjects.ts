@@ -58,7 +58,7 @@ export const RegistrationObjects = {
     perefferedDistruct: {
         xpath: "//app-label[@label='ELIGIBILITY.ADDITIONAL_QUESTIONS_FORM.LABEL.PREFERRED_DISTRICT']/parent::div/descendant::ng-select"
     },
-    distructOption: { role: "option", name: "البلد" },
+    distructOption: { role: "option", name: "المروج" },
 
     currentLivingStatus: {
         xpath: "//app-dropdown[@formcontrolname='living_situation']/descendant::ng-select"
@@ -126,5 +126,21 @@ export const RegistrationObjects = {
     },
     monthRemainingInputfield:{
         xpath:"//input[@formcontrolname='num_months_remaining']"
+    },
+
+    serviceNamePopup:{
+        xpath:"//app-user-feedback/descendant::span[contains(text(),'الاستحقاق')]"
+    },
+    closeButton:{
+        xpath:"//button[text()=' إغلاق ']"
+    },
+    submitButtonPopup:{
+        xpath:"//button[text()=' إرسال ']"
+    },
+    ratingStars:{
+        xpath:"//app-user-feedback/descendant::img[5]"
+    },
+    commentSentPopup:{
+        xpath:"//h3[text()=' تم إرسال التعليقات بنجاح ']"
     }
 } as const

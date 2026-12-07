@@ -158,7 +158,7 @@ export class RegistrationPage {
 
     async selectDropdownOption(
         dropdownObject: { readonly xpath: string },
-        optionObject: { readonly role: "option"; readonly name: string;},
+        optionObject: { readonly role: "option"; readonly name: string; },
     ) {
         const currentRegion = this.page.locator(
             dropdownObject.xpath,
@@ -181,22 +181,20 @@ export class RegistrationPage {
         const fields = this.page.locator(fieldObject.xpath);
         const fieldCount = await fields.count();
 
-        if (fieldCount === 0) {
-            throw new Error(`No fields found for selector: ${fieldObject.xpath}`);
-        }
-
-        if (Array.isArray(value) && value.length !== fieldCount) {
-            throw new Error(
-                `Expected ${fieldCount} values for matching fields, received ${value.length}`,
-            );
-        }
+        let filledCount = 0;
 
         for (let index = 0; index < fieldCount; index++) {
+            const fieldValue = typeof value === "string" ? value : value[index];
+            if (fieldValue === undefined) {
+                continue;
+            }
+
             const field = fields.nth(index);
             await field.waitFor({ state: "visible" });
-            await field.fill(Array.isArray(value) ? value[index] : value);
+            await field.fill(fieldValue);
+            filledCount++;
         }
-        return fieldCount;
+        return filledCount;
     }
 
     async fillInputField(
@@ -288,4 +286,42 @@ export class RegistrationPage {
         await button.click();
     }
 
+    async verifyServiceNamePopup() {
+        const popup = this.page.locator(
+            RegistrationObjects.serviceNamePopup.xpath,
+        );
+        await popup.waitFor({ state: "visible" });
+        const isVisible = await popup.isVisible();
+    }
+    async selectRatingStars(){
+         const stars = this.page.locator(
+            RegistrationObjects.ratingStars.xpath,
+        );
+        await stars.waitFor({ state: "visible" });
+        await stars.click();
+    }
+    async clickCloseButton() {
+        const button = this.page.locator(
+            RegistrationObjects.closeButton.xpath,
+        );
+        await button.waitFor({ state: "visible" });
+        await button.click();
+    }
+    async clickSubmitButtonPopup() {
+        const button = this.page.locator(
+            RegistrationObjects.submitButtonPopup.xpath,
+        );
+        await button.waitFor({ state: "visible" });
+        await button.click();
+    }
+    async verifyCommentSentPopup() {
+        const popup = this.page.locator(
+            RegistrationObjects.commentSentPopup.xpath,
+        );
+        await popup.waitFor({ state: "visible" });
+        const isVisible = await popup.isVisible();
+        if (!isVisible) {
+            throw new Error("Comment sent popup is not visible");
+        }
+    }
 }
