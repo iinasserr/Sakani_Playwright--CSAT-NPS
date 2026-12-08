@@ -4,6 +4,16 @@ import { Products } from '@base-class/web-app';
 
 dotenv.config();
 
+// CSAT popup specs run in their own projects (see `projects`): desktop window, and minimized
+// (responsive) windows sized like a tablet, an Android phone and an iPhone, in Arabic and English
+const CSAT_SPECS = /csat-.*\.spec\.ts$/;
+const CSAT_WINDOWS = [
+  { name: 'desktop', layout: 'desktop', width: 1440, height: 900 },
+  { name: 'tablet', layout: 'responsive', width: 768, height: 1024 },
+  { name: 'android', layout: 'responsive', width: 412, height: 915 },
+  { name: 'iphone', layout: 'responsive', width: 390, height: 844 },
+] as const;
+
 const timestamp = new Date().toISOString().replace(/[:T]/g, '-').replace(/\..+/, '');
 
 export default defineConfig({
@@ -60,7 +70,22 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
+      testIgnore: CSAT_SPECS,
       use: { ...devices['Desktop Chrome'], viewport: null, deviceScaleFactor: undefined },
     },
+    // CSAT popup specs: each runs per language, on a full desktop window and on minimized windows
+    ...(['ar', 'en'] as const).flatMap((lang) =>
+      CSAT_WINDOWS.map((w) => ({
+        name: `${w.name}-${lang}`,
+        testMatch: CSAT_SPECS,
+        grep: new RegExp(`(?=.*@${w.layout})(?=.*@${lang})`),
+        use: {
+          ...devices['Desktop Chrome'],
+          viewport: { width: w.width, height: w.height },
+          deviceScaleFactor: undefined,
+          launchOptions: { args: ['--disable-features=LocalNetworkAccessCheck', '--disable-blink-features=AutomationControlled'] },
+        },
+      }))
+    ),
   ],
 });

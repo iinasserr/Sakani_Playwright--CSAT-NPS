@@ -363,13 +363,91 @@
         "userId": "1070001592"
       }
     },
-     "update-sakani-services-page": {
+    "update-sakani-services-page": {
       "adminEmailCms": "sakani.cms@oivan.com",
       "adminPasswordCms": "1234Abcd"
     },
-     "update-balady-plus-url": {
+    "update-balady-plus-url": {
       "projectName": "مشروع مساكن طيبة المدائن",
       "megaProjectName": "ضاحية احسان"
+    },
+    "csat-eligibility-check": {
+      "maxPopupsPerUser": 2,
+      "userPool": [
+        {
+          "id": "1300106778",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300988548",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300341201",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300466784",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300052808",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300436498",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300240825",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300471743",
+          "popupsShown": 3
+        },
+        {
+          "id": "1300233069",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300308564",
+          "popupsShown": 2
+        },
+        {
+          "id": "1300976188",
+          "popupsShown": 2
+        },
+        {
+          "id": "1800988548",
+          "popupsShown": 2
+        },
+        {
+          "id": "1800233069",
+          "popupsShown": 2
+        },
+        {
+          "id": "1800308564",
+          "popupsShown": 2
+        },
+        {
+          "id": "1800976188",
+          "popupsShown": 2
+        },
+        {
+          "id": "1800240825",
+          "popupsShown": 2
+        }
+      ],
+      "family": {
+        "guardianId": "1000239030",
+        "guardianDob": "1380-02-10",
+        "fatherId": "1000233030",
+        "fatherDob": "1380-02-10",
+        "motherId": "1000239030",
+        "motherDob": "1390-02-10",
+        "deedNumber": "42342342424"
+      }
     }
   }
 }
